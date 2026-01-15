@@ -1,3 +1,3 @@
-# 🧾 Quiz-Application Backend (Spring Boot)
+#  Quiz-Application Backend (Spring Boot)
 
 A RESTful API
